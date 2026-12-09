@@ -3,3 +3,11 @@ client.py keep alive - manuelle oder automatische???
 client.py und server.py in mehrere dateien splitten
 
 client.py kein ton beim morsen pls
+
+gradio als GUI builder auch auf handy ausführbar
+
+server aufteilen
+
+server hat morse alphate bild online (und baum)
+server nur letzten 100 zeilen
+server alles alles anzeigen (auch bots)

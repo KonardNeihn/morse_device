@@ -56,8 +56,8 @@ void InputTask(void* pvParameters) {
         }
         package.payload.push_back(signal);  // fertiges Byte anhängen
       }
-      showStatus(1);          // blinkt, um zu zeigen, dass aufnahme beenedet
-      isRecording = false;                        // Aufnahme beendet
+      isRecording = false;    // Aufnahme beendet (ZUVOR, damit showStatus blinzeln darf)
+      showStatus(1);          // blinkt, um zu zeigen, dass die Aufnahme beendet ist
 
       // --- Paket ist fertig: passenden Zielort wählen. ---
       package.size = package.payload.size();
